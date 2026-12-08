@@ -154,7 +154,7 @@ neurosploit host 10.0.0.5 --mcp-profile ad
 
 ---
 
-## Offensive operations (authorized)
+## Offensive operations
 
 Opt-in, auditable red-team capabilities on top of the assessment harness. High-impact modules are **disabled by default** and gated by operator checkpoints.
 
@@ -268,12 +268,6 @@ Every run → `runs/ns-<ts>-<target>/`:
 ## Integrations
 
 GitHub / GitLab PR review gate · `@neurosploit` mention bot · Jira cards per finding · MCP server (`neurosploit mcp`) · Compliance mapping (PCI-DSS / HIPAA / SOC 2 / GDPR) · Neo4j graph · OpenSearch logs
-
----
-
-## Safety
-
-For **authorized** testing only. High-impact modules (C2, phishing, exfiltration) are opt-in and gated by operator checkpoints; agents stay in scope, require proof of exploitation, and do not run destructive/DoS actions without explicit authorization. You are responsible for having permission for every target.
 
 ---
 
